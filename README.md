@@ -2,6 +2,9 @@
 
 A full-stack web application for security researchers to manage bug bounty reconnaissance workflows.
 
+**Author**: Darshini (@darshini2003)  
+**Repository**: https://github.com/darshini2003/Simon-Bug-Bounty.git
+
 ## Features
 
 ### Backend (Python FastAPI)
